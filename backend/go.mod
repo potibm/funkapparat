@@ -8,7 +8,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/config v1.34.2
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.2
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.1
-	github.com/brianvoe/gofakeit/v7 v7.18.12
+	github.com/brianvoe/gofakeit/v7 v7.20.0
 	github.com/getsentry/sentry-go v0.50.1
 	github.com/getsentry/sentry-go/gin v0.50.1
 	github.com/gin-contrib/cors v1.7.11
